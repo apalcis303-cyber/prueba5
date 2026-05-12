@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eXe-MANIFEST-mp2svzpisag3p"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_v1p2">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>imslrm.xml</adlcp:location>
+  </metadata>
+  <organizations default="eXe-mp2svzpisag3p">
+    <organization identifier="eXe-mp2svzpisag3p" structure="hierarchical">
+      <title>SDA 10. MEDIMOS LA NATURALEZA</title>
+      <item identifier="ITEM-page-mp2su3yl-uyrk9b3gp" identifierref="RES-page-mp2su3yl-uyrk9b3gp" isvisible="true">
+        <title>Introducción</title>
+      </item>
+      <item identifier="ITEM-page-mp2su3yp-e1z9aawbg" identifierref="RES-page-mp2su3yp-e1z9aawbg" isvisible="true">
+        <title>Conociendo nuestra SDA</title>
+      </item>
+      <item identifier="ITEM-page-mp2su3yr-0yo7mjvzp" identifierref="RES-page-mp2su3yr-0yo7mjvzp" isvisible="true">
+        <title>¡No te olvides de los peligros de internet!</title>
+      </item>
+      <item identifier="ITEM-page-mp2su3ys-worq115y3" identifierref="RES-page-mp2su3ys-worq115y3" isvisible="true">
+        <title>Línea temporal de nuestra SDA. MAPA MENTAL</title>
+      </item>
+      <item identifier="ITEM-page-mp2su3yu-tv1t2seiq" identifierref="RES-page-mp2su3yu-tv1t2seiq" isvisible="true">
+        <title>Dónde encontrar nuestros recursos</title>
+        <item identifier="ITEM-page-mp2su3yv-egnlbsrmj" identifierref="RES-page-mp2su3yv-egnlbsrmj" isvisible="true">
+          <title>Recursos de la SDA</title>
+        </item>
+        <item identifier="ITEM-page-mp2su3yw-30zpui9k4" identifierref="RES-page-mp2su3yw-30zpui9k4" isvisible="true">
+          <title>Recursos digitales diarios</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mp2su3yx-yd5z3trii" identifierref="RES-page-mp2su3yx-yd5z3trii" isvisible="true">
+        <title>Nuestro producto final</title>
+      </item>
+      <item identifier="ITEM-page-mp2su3yy-jziqtx73l" identifierref="RES-page-mp2su3yy-jziqtx73l" isvisible="true">
+        <title>Guía didáctica</title>
+      </item>
+      <item identifier="ITEM-page-mp2su3yz-ow911853k" identifierref="RES-page-mp2su3yz-ow911853k" isvisible="true">
+        <title>Créditos</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-page-mp2su3yl-uyrk9b3gp" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3yp-e1z9aawbg" type="webcontent" adlcp:scormtype="sco" href="html/conociendo-nuestra-sda.html">
+      <file href="html/conociendo-nuestra-sda.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3yr-0yo7mjvzp" type="webcontent" adlcp:scormtype="sco" href="html/no-te-olvides-de-los-peligros-de-internet.html">
+      <file href="html/no-te-olvides-de-los-peligros-de-internet.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3ys-worq115y3" type="webcontent" adlcp:scormtype="sco" href="html/linea-temporal-de-nuestra-sda-mapa-mental.html">
+      <file href="html/linea-temporal-de-nuestra-sda-mapa-mental.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3yu-tv1t2seiq" type="webcontent" adlcp:scormtype="sco" href="html/donde-encontrar-nuestros-recursos.html">
+      <file href="html/donde-encontrar-nuestros-recursos.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3yv-egnlbsrmj" type="webcontent" adlcp:scormtype="sco" href="html/recursos-de-la-sda.html">
+      <file href="html/recursos-de-la-sda.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3yw-30zpui9k4" type="webcontent" adlcp:scormtype="sco" href="html/recursos-digitales-diarios.html">
+      <file href="html/recursos-digitales-diarios.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3yx-yd5z3trii" type="webcontent" adlcp:scormtype="sco" href="html/nuestro-producto-final.html">
+      <file href="html/nuestro-producto-final.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3yy-jziqtx73l" type="webcontent" adlcp:scormtype="sco" href="html/guia-didactica.html">
+      <file href="html/guia-didactica.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mp2su3yz-ow911853k" type="webcontent" adlcp:scormtype="sco" href="html/creditos.html">
+      <file href="html/creditos.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="COMMON_FILES" type="webcontent" adlcp:scormtype="asset">
+      <file href="content.dtd"/>
+      <file href="content.xml"/>
+      <file href="content/css/base.css"/>
+      <file href="content/img/exe_powered_logo.png"/>
+      <file href="content/resources/a4e68315-6e45-ae93-8f8e-7ead12eb8ef8.jpg"/>
+      <file href="content/resources/picjumbo_com-child-865116.jpg"/>
+      <file href="idevices/text/exequextsq.svg"/>
+      <file href="idevices/text/text.css"/>
+      <file href="idevices/text/text.html"/>
+      <file href="idevices/text/text.js"/>
+      <file href="imslrm.xml"/>
+      <file href="libs/SCOFunctions.js"/>
+      <file href="libs/SCORM_API_wrapper.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js.map"/>
+      <file href="libs/bootstrap/bootstrap.min.css"/>
+      <file href="libs/bootstrap/bootstrap.min.css.map"/>
+      <file href="libs/common.js"/>
+      <file href="libs/common_i18n.js"/>
+      <file href="libs/exe_export.js"/>
+      <file href="libs/favicon.ico"/>
+      <file href="libs/jquery/jquery.min.js"/>
+      <file href="theme/config.xml"/>
+      <file href="theme/fonts/Nunito-Bold.woff"/>
+      <file href="theme/fonts/Nunito-Bold.woff2"/>
+      <file href="theme/fonts/Nunito-BoldItalic.woff"/>
+      <file href="theme/fonts/Nunito-BoldItalic.woff2"/>
+      <file href="theme/fonts/Nunito-Italic.woff"/>
+      <file href="theme/fonts/Nunito-Italic.woff2"/>
+      <file href="theme/fonts/Nunito-Regular.woff"/>
+      <file href="theme/fonts/Nunito-Regular.woff2"/>
+      <file href="theme/icons/activity.png"/>
+      <file href="theme/icons/agreement.png"/>
+      <file href="theme/icons/alert.png"/>
+      <file href="theme/icons/arts.png"/>
+      <file href="theme/icons/ask.png"/>
+      <file href="theme/icons/book.png"/>
+      <file href="theme/icons/calculate.png"/>
+      <file href="theme/icons/case.png"/>
+      <file href="theme/icons/chrono.png"/>
+      <file href="theme/icons/collaborative.png"/>
+      <file href="theme/icons/competencies.png"/>
+      <file href="theme/icons/diary.png"/>
+      <file href="theme/icons/diary_alt.png"/>
+      <file href="theme/icons/discuss.png"/>
+      <file href="theme/icons/download.png"/>
+      <file href="theme/icons/draw.png"/>
+      <file href="theme/icons/english.png"/>
+      <file href="theme/icons/experiment.png"/>
+      <file href="theme/icons/explore.png"/>
+      <file href="theme/icons/file.png"/>
+      <file href="theme/icons/gallery.png"/>
+      <file href="theme/icons/geography.png"/>
+      <file href="theme/icons/guide.png"/>
+      <file href="theme/icons/history.png"/>
+      <file href="theme/icons/info.png"/>
+      <file href="theme/icons/interactive.png"/>
+      <file href="theme/icons/letters.png"/>
+      <file href="theme/icons/listen.png"/>
+      <file href="theme/icons/math.png"/>
+      <file href="theme/icons/music.png"/>
+      <file href="theme/icons/nature.png"/>
+      <file href="theme/icons/objetives.png"/>
+      <file href="theme/icons/observe.png"/>
+      <file href="theme/icons/passport.png"/>
+      <file href="theme/icons/perform.png"/>
+      <file href="theme/icons/piece.png"/>
+      <file href="theme/icons/pieces.png"/>
+      <file href="theme/icons/play.png"/>
+      <file href="theme/icons/present.png"/>
+      <file href="theme/icons/reflection.png"/>
+      <file href="theme/icons/roadmap.png"/>
+      <file href="theme/icons/share.png"/>
+      <file href="theme/icons/sport.png"/>
+      <file href="theme/icons/start.png"/>
+      <file href="theme/icons/stop.png"/>
+      <file href="theme/icons/suitcase.png"/>
+      <file href="theme/icons/technology.png"/>
+      <file href="theme/icons/think.png"/>
+      <file href="theme/icons/think_alt.png"/>
+      <file href="theme/icons/video.png"/>
+      <file href="theme/img/arrow.svg"/>
+      <file href="theme/img/arrow_back.svg"/>
+      <file href="theme/img/arrow_color.svg"/>
+      <file href="theme/img/arrow_down.svg"/>
+      <file href="theme/img/arrow_down_color.svg"/>
+      <file href="theme/img/arrow_down_white.svg"/>
+      <file href="theme/img/arrow_forward.svg"/>
+      <file href="theme/img/arrow_up.svg"/>
+      <file href="theme/img/arrow_up_white.svg"/>
+      <file href="theme/img/back_arrow.svg"/>
+      <file href="theme/img/background.png"/>
+      <file href="theme/img/book.svg"/>
+      <file href="theme/img/book_color.svg"/>
+      <file href="theme/img/book_white.svg"/>
+      <file href="theme/img/forward_arrow.svg"/>
+      <file href="theme/img/licenses.gif"/>
+      <file href="theme/img/logo.png"/>
+      <file href="theme/img/logo_responsive.png"/>
+      <file href="theme/img/menu_closed.svg"/>
+      <file href="theme/img/menu_open.svg"/>
+      <file href="theme/img/menu_open_black.svg"/>
+      <file href="theme/img/search.svg"/>
+      <file href="theme/img/switch.svg"/>
+      <file href="theme/img/switch_white.svg"/>
+      <file href="theme/img/teacher_hat.svg"/>
+      <file href="theme/screenshot.png"/>
+      <file href="theme/style.css"/>
+      <file href="theme/style.js"/>
+    </resource>
+  </resources>
+</manifest>
